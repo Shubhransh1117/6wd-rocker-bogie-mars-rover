@@ -1,0 +1,16 @@
+Category,Item,Quantity,Specification / Notes
+Mechanical,PVC Pipe (1-inch / 25mm),3 meters,Schedule 40 white PVC for main rocker and bogie legs
+Mechanical,PVC 45-Degree Elbows (25mm),8,For angled rocker-bogie leg geometry
+Mechanical,PVC T-Joints (25mm),6,For wheel motor housings and main pivot hubs
+Mechanical,Aluminum Flat Bar (25mm x 3mm),1 meter,For differential bar and pivot linkages
+Mechanical,Ball Bearings (608ZZ),6,For smooth low-friction rocker and differential pivots
+Mechanical,Nuts Bolts & Washers (M5/M6),1 pack,Stainless steel hardware with nylon locknuts
+Drivetrain,12V DC Geared Motors,6,100–200 RPM Johnson / 37mm high-torque gear motors
+Drivetrain,Off-Road RC Monster Truck Wheels,6,110mm–130mm rubber tires with hex adapters
+Power,3S LiPo Battery,1,11.1V 2200mAh–5200mAh 30C+ with XT60 connector
+Control,RC Transmitter & Receiver,1,FlySky FS-i6 (6-channel) or similar PWM receiver
+Electronics (Option A),ElectroCraze 20D-BD ESC,1,Dual-channel 20A continuous / 45A peak brushed ESC
+Electronics (Option B),BTS7960 43A Motor Driver,2,One module per side (Left bank & Right bank)
+Electronics (Option B),Micro Servo (SG90 / MG90S),2,Salvage internal control PCB + potentiometer
+Electronics (Option B),7805 Voltage Regulator + Caps,2,Dedicated 5V supply for BTS7960 & servo PCBs
+Electronics (Option B),10k Ohm Resistors,4,Two per servo PCB to replace the potentiometer
